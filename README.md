@@ -3,16 +3,16 @@
 ## NAME: SWETHA K
 ## REGISTER NUMBER : 212224230284
 
-# Objective
+## Objective
 To implement matrix multiplication on the GPU using the cuBLAS library in CUDA C, and analyze the performance improvement over CPU-based matrix multiplication by leveraging GPU acceleration.
 
-# AIM:
+## AIM:
 To utilize the cuBLAS library for performing matrix multiplication on NVIDIA GPUs, enhancing the performance of matrix operations by parallelizing computations and utilizing efficient GPU memory access.
 
 Code Overview
 In this experiment, you will work with the provided CUDA C code that performs matrix multiplication using the cuBLAS library. The code initializes two matrices (A and B) on the host, transfers them to the GPU device, and uses cuBLAS functions to compute the matrix product (C). The resulting matrix C is then transferred back to the host for verification and output.
 
-# EQUIPMENTS REQUIRED:
+## EQUIPMENTS REQUIRED:
 Hardware:
 PC with NVIDIA GPU
 Google Colab with NVCC compiler
@@ -21,7 +21,7 @@ CUDA Toolkit (with cuBLAS library)
 NVCC (NVIDIA CUDA Compiler)
 Sample datasets for matrix multiplication (e.g., random matrices)
 
-# PROCEDURE:
+## PROCEDURE:
 Tasks:
 Initialize Host Memory:
 
@@ -183,15 +183,12 @@ with open("matrix_multiplication.cu", "w") as file:
     file.write(cuda_code)
 ```
 
-# OUTPUT:
+## OUTPUT:
 
 <img width="890" height="358" alt="image" src="https://github.com/user-attachments/assets/5eb7ac02-3b6b-4c61-afb9-862347b3a47a" />
 
 
-# RESULT:
+## RESULT:
 
 Thus, the matrix multiplication has been successfully implemented using the cuBLAS library in CUDA C, demonstrating the enhanced performance of GPU-based computation over CPU-based approaches.
 
-# RESULT:
-
-Thus, the matrix multiplication
